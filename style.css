@@ -1,0 +1,266 @@
+/* RESET E CONFIGURAÇÕES BASE */
+html {
+    scroll-behavior: smooth;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+body {
+    background-color: #f9fbf9;
+    color: #2c3e2e;
+    line-height: 1.7;
+}
+
+.container {
+    width: 90%;
+    max-width: 1140px;
+    margin: 0 auto;
+}
+
+.secao {
+    padding: 80px 0;
+}
+
+.secao-titulo {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.secao-titulo h2 {
+    font-size: 2.3rem;
+    color: #1b4320;
+    margin-bottom: 10px;
+}
+
+.secao-titulo p {
+    color: #689f38;
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+/* CABEÇALHO */
+header {
+    background-color: #1b4320;
+    padding: 20px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h2 {
+    color: #ffffff;
+    font-size: 1.6rem;
+}
+
+.logo h2 span {
+    color: #8bc34a;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 25px;
+}
+
+nav ul li a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    transition: color 0.3s;
+}
+
+nav ul li a:hover {
+    color: #8bc34a;
+}
+
+/* BANNER PRINCIPAL (HERO) */
+.hero-section {
+    background-color: #245229;
+    color: #ffffff;
+    padding: 100px 0;
+    text-align: center;
+    border-bottom: 6px solid #8bc34a;
+}
+
+.hero-content h1 {
+    font-size: 3.2rem;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    font-size: 1.3rem;
+    max-width: 800px;
+    margin: 0 auto 40px auto;
+    color: #e8f5e9;
+}
+
+.botoes-hero {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.btn {
+    padding: 14px 30px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+}
+
+.btn-verde {
+    background-color: #8bc34a;
+    color: #1b4320;
+}
+
+.btn-verde:hover {
+    background-color: #ffffff;
+    color: #1b4320;
+}
+
+.btn-transp {
+    border: 2px solid #ffffff;
+    color: #ffffff;
+}
+
+.btn-transp:hover {
+    background-color: #ffffff;
+    color: #245229;
+}
+
+/* TEXTO SOBRE */
+.sobre-texto {
+    max-width: 850px;
+    margin: 0 auto;
+    text-align: center;
+    font-size: 1.2rem;
+}
+
+/* CARD DE PILARES */
+.pilares-secao {
+    background-color: #edf4ee;
+    padding: 70px 0;
+}
+
+.cards-grid {
+    display: flex;
+    gap: 30px;
+}
+
+.card {
+    background-color: #ffffff;
+    padding: 40px 30px;
+    border-radius: 12px;
+    flex: 1;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.03);
+    border-top: 5px solid #8bc34a;
+}
+
+.card h3 {
+    color: #1b4320;
+    margin-bottom: 15px;
+    font-size: 1.4rem;
+}
+
+.card-icone {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+/* PROJETOS GRID */
+.projetos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    margin-top: 20px;
+}
+
+.projeto-item {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    border-left: 5px solid #1b4320;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.02);
+}
+
+.projeto-item h4 {
+    color: #1b4320;
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+/* SEÇÃO DICAS INTERATIVAS */
+.dicas-secao {
+    background-color: #1b4320;
+    color: #ffffff;
+    padding: 80px 0;
+    text-align: center;
+}
+
+.caixa-interativa {
+    background-color: #ffffff;
+    color: #333333;
+    padding: 40px;
+    border-radius: 12px;
+    max-width: 600px;
+    margin: 30px auto 0 auto;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+}
+
+#texto-dica {
+    font-size: 1.25rem;
+    margin-bottom: 25px;
+    min-height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 500;
+}
+
+#btn-dica {
+    background-color: #8bc34a;
+    color: #1b4320;
+    border: none;
+    padding: 12px 30px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+#btn-dica:hover {
+    background-color: #245229;
+    color: #ffffff;
+}
+
+/* RODAPÉ */
+footer {
+    background-color: #112a14;
+    color: #b0cbb3;
+    text-align: center;
+    padding: 30px 0;
+    font-size: 0.95rem;
+}
+
+/* RESPONSIVIDADE (Telas menores) */
+@media (max-width: 768px) {
+    .header-container {
+        flex-direction: column;
+        gap
